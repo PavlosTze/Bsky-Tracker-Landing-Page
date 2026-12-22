@@ -12,6 +12,7 @@ import logo from '../assets/logo.webp';
 import { getImageSrc } from '../lib/images';
 import { Sheet, SheetContent, SheetTrigger, SheetClose } from './ui/sheet';
 import LanguageSelector from './LanguageSelector';
+import {articleLabels} from '../data/articles';
 import {getMessages} from '../i18n/messages';
 
 const Header = ({ showGuides = true, showFeatures = true, onDownloadClick, locale = 'en', messages = getMessages('en') }) => {
@@ -50,10 +51,10 @@ const Header = ({ showGuides = true, showFeatures = true, onDownloadClick, local
               </div>
             </Link>
             <Link href={`/${locale}`} className="block">
-              <span className="whitespace-nowrap text-base font-bold leading-tight text-white transition-colors hover:text-blue-300 lg:text-lg">{common.appName}</span>
+              <span className="whitespace-nowrap text-base font-bold leading-tight text-white transition-colors hover:text-blue-300 lg:text-lg"><span className="min-[380px]:hidden">{common.shortName}</span><span className="hidden min-[380px]:inline">{common.appName}</span></span>
             </Link>
           </div>
-          <nav className="hidden lg:flex items-center space-x-8">
+          <nav className="hidden xl:flex items-center space-x-6">
             {showFeatures && (
               <button 
                 onClick={scrollToFeatures}
@@ -65,6 +66,7 @@ const Header = ({ showGuides = true, showFeatures = true, onDownloadClick, local
             {showGuides && (
               <a href={`/${locale}/guides`} target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-colors">{common.guides}</a>
             )}
+            <Link href={`/${locale}/articles`} className="text-white/80 hover:text-white">{articleLabels[locale].nav}</Link>
             <LanguageSelector locale={locale} label={common.language} />
             <Button 
               variant="outline" 
@@ -83,7 +85,7 @@ const Header = ({ showGuides = true, showFeatures = true, onDownloadClick, local
             </Button>
           </nav>
           {/* Mobile menu button */}
-          <div className="lg:hidden">
+          <div className="xl:hidden">
             <Sheet>
               <SheetTrigger asChild>
                 <button type="button" aria-label="Open menu" className="p-2 rounded-lg border border-white/20 text-white hover:bg-white/10">
@@ -115,6 +117,9 @@ const Header = ({ showGuides = true, showFeatures = true, onDownloadClick, local
                       </a>
                     </SheetClose>
                   )}
+                  <SheetClose asChild>
+                    <Link href={`/${locale}/articles`} className="text-white text-lg text-left">{articleLabels[locale].nav}</Link>
+                  </SheetClose>
                   <SheetClose asChild>
                     <button
                       type="button"

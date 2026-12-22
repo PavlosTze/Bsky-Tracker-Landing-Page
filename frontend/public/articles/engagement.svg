@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1">
+      <stop stop-color="#542b93"/><stop offset="1" stop-color="#fa7890"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h960v360H0z"/>
+  <circle cx="480" cy="210" r="290" fill="white" opacity=".08"/>
+  <circle cx="480" cy="210" r="196" fill="white" opacity=".1"/>
+  <path d="M0 241q140-104 335 28t340-24 285-61v176H0z" fill="#192d77" opacity=".32"/>
+  <path d="M0 296q148-78 332 12t398-12 230 9v55H0z" fill="#1e2268" opacity=".56"/>
+  <g stroke="#ffdaa0" stroke-width="8" stroke-linecap="round">
+    <path d="M205 245l170-107 197 61 174-124"/>
+    <path d="M700 69l49 4-9 49"/>
+  </g>
+  <g fill="#fff3e1">
+    <circle cx="205" cy="245" r="16"/><circle cx="572" cy="199" r="16"/>
+    <path d="M313 67h124q23 0 23 23v83q0 23-23 23h-44l-39 33 4-33h-45q-23 0-23-23V90q0-23 23-23"/>
+  </g>
+  <path fill="#ed567c" d="M375 166l-32-31c-27-30 12-55 32-29 20-26 59-1 32 29z"/>
+  <path d="M200 93q3 19 20 21-17 1-20 21-3-20-20-21 17-2 20-21m555 95q2 15 16 16-14 1-16 16-2-15-16-16 14-1 16-16" fill="#fff"/>
+</svg>

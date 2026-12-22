@@ -18,10 +18,12 @@ import {
     Heart,
     History,
     List,
+    Package,
     Shield,
     Star,
     Target,
     Trophy,
+    UserMinus,
     Users,
     Wrench
 } from 'lucide-react';
@@ -29,6 +31,8 @@ import {changelogData} from '../data/changelog';
 import {Carousel, CarouselContent, CarouselItem, CarouselNext, CarouselPrevious} from './ui/carousel';
 import {Dialog, DialogContent} from './ui/dialog';
 import Header from './Header';
+import {articleLabels} from '../data/articles';
+import ArticleCards from './ArticleCards';
 import Footer from './Footer';
 import {getImageSrc} from '../lib/images';
 import en1 from '../assets/en/1.webp';
@@ -58,6 +62,12 @@ import ja6 from '../assets/ja/6.webp';
 import playStoreButton from '../assets/play_store.webp';
 import appStoreButton from '../assets/app_store.webp';
 import {getMessages} from '../i18n/messages';
+
+const featuredGuides = new Map([
+    ['clean-follows-bluesky', Wrench],
+    ['see-who-unfollowed-you-bluesky', UserMinus],
+    ['starter-packs-youre-in-bluesky', Package],
+]);
 
 const screenshotSources = {
     en: [en1, en2, en3, en4, en5, en6],
@@ -343,55 +353,46 @@ const LandingPage = ({locale = 'en', messages = getMessages('en')}) => {
                     </div>
                 </section>
 
-                {/* Learn How Section */}
-                <section className="py-20">
-                    <div className="container mx-auto px-6">
-                        <div className="text-center mb-16">
-                            <h2 className="text-xl font-bold text-white mb-4">
-                                {landing.learnTitle}
-                            </h2>
-                            <p className="text-lg text-white/70">
-                                {landing.learnSubtitle}
-                            </p>
-                        </div>
+                <section id="articles" className="pt-16">
+                    <div className="mx-auto max-w-5xl px-6">
+                        <h2 className="mb-8 text-center text-xl font-bold text-white">
+                            <Link href={`/${locale}/articles`} className="hover:text-blue-200">{articleLabels[locale].title}</Link>
+                        </h2>
+                        <ArticleCards locale={locale}/>
+                    </div>
+                </section>
 
-                        <div className="max-w-4xl mx-auto">
-                            <div className="grid md:grid-cols-1 gap-8">
-                                <Link href={`/${locale}/guides/clean-follows-bluesky`} target="_blank" rel="noopener noreferrer"
-                                      className="block">
-                                    <Card
-                                        className="bg-white/10 border-white/20 backdrop-blur-md hover:bg-white/20 transition-all duration-300 cursor-pointer h-full">
-                                        <CardContent className="p-6">
-                                            <div className="flex items-start space-x-4">
-                                                <div className="p-3 bg-blue-500/20 rounded-lg">
-                                                    <Wrench className="w-6 h-6 text-blue-300"/>
-                                                </div>
-                                                <div className="flex-1">
-                                                    <h3 className="text-lg font-semibold text-white mb-2">{landing.guideCardTitle}</h3>
-                                                    <p className="text-white/80 mb-4">{landing.guideCardDescription}</p>
-                                                    <div className="flex items-center text-blue-300 text-sm">
-                                                        <span>{common.viewGuide}</span>
-                                                        <ArrowRight className="w-4 h-4 ml-2"/>
-                                                    </div>
-                                                </div>
-                                            </div>
-                                        </CardContent>
-                                    </Card>
-                                </Link>
-                            </div>
+                <section id="guides" className="py-20">
+                    <div className="mx-auto max-w-5xl px-6">
+                        <div className="text-center mb-8">
+                            <h2 className="text-xl font-bold text-white mb-4">{landing.learnTitle}</h2>
+                            <p className="text-lg text-white/70">{landing.learnSubtitle}</p>
                         </div>
-
-                        <div className="text-center mt-12">
-                            <Link href={`/${locale}/guides`} target="_blank" rel="noopener noreferrer">
-                                <Button
-                                    size="lg"
-                                    variant="outline"
-                                    className="border-white/30 text-white hover:bg-white/10 px-8 py-4 text-lg"
-                                >
+                        <div className="grid gap-5 md:grid-cols-3">
+                            {messages.guides.items.filter(guide => featuredGuides.has(guide.id)).map(guide => {
+                                const Icon = featuredGuides.get(guide.id);
+                                return (
+                                    <Link key={guide.id} href={`/${locale}/guides/${guide.id}`}
+                                          className="flex flex-col items-start rounded-xl border border-white/20 bg-white/10 p-6 transition hover:bg-white/20">
+                                        <div className="mb-4 rounded-lg bg-blue-500/20 p-3">
+                                            <Icon className="h-6 w-6 text-blue-300"/>
+                                        </div>
+                                        <h3 className="mb-2 text-lg font-semibold text-white">{guide.title}</h3>
+                                        <p className="mb-5 text-white/80">{guide.description}</p>
+                                        <span className="mt-auto flex items-center text-sm text-blue-200">
+                                            {common.viewGuide} <ArrowRight className="ml-2 h-4 w-4"/>
+                                        </span>
+                                    </Link>
+                                );
+                            })}
+                        </div>
+                        <div className="mt-10 text-center">
+                            <Button asChild size="lg" variant="outline" className="border-white/30 text-white hover:bg-white/10 px-8 py-4 text-lg">
+                                <Link href={`/${locale}/guides`}>
                                     <BookOpen className="w-5 h-5 mr-2"/>
                                     {common.viewAllGuides}
-                                </Button>
-                            </Link>
+                                </Link>
+                            </Button>
                         </div>
                     </div>
                 </section>

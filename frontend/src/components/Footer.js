@@ -7,6 +7,7 @@ import logo from '../assets/logo.webp';
 import {getImageSrc} from '../lib/images';
 import appStoreButton from "@/assets/app_store.webp";
 import playStoreButton from "@/assets/play_store.webp";
+import {articleLabels} from '../data/articles';
 import {getMessages} from '../i18n/messages';
 
 const StoreButtons = ({messages}) => {
@@ -102,6 +103,7 @@ const Footer = ({locale = 'en', messages = getMessages('en')}) => {
                             </li>
                             <li><Link href={`/${locale}/guides`} target="_blank" rel="noopener noreferrer"
                                       className="hover:text-white">{common.guidesTutorials}</Link></li>
+                            <li><Link href={`/${locale}/articles`} className="hover:text-white">{articleLabels[locale].nav}</Link></li>
                             <li>
                                 <button onClick={handleFAQClick} className="hover:text-white text-left">{common.faq}</button>
                             </li>
