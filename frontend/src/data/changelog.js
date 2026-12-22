@@ -1,8 +1,17 @@
 export const changelogData = [
     {
-        version: "4.0.0",
-        date: "October 29, 2026",
+        version: "4.1.0",
+        date: "December 20, 2026",
         isLatest: true,
+        changes: [
+            "Open any user's profile to see which users it blocks and which users block it.",
+            "Also explore the moderation lists and starter packs that include that profile."
+        ]
+    },
+    {
+        version: "4.0.1",
+        date: "October 29, 2026",
+        isLatest: false,
         changes: [
             "Added support for multiple accounts."
         ]
