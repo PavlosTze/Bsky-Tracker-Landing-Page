@@ -2,10 +2,13 @@ import React from 'react';
 import Link from 'next/link';
 import {
   ArrowLeft,
+  AtSign,
+  CalendarDays,
   CheckCircle2,
   Filter,
   Info,
   ListChecks,
+  Package,
   Shield,
   UserMinus,
   Users,
@@ -18,6 +21,9 @@ import {Card, CardContent} from './ui/card';
 import {getMessages} from '../i18n/messages';
 
 const guideIcons = {
+  'at-sign': AtSign,
+  calendar: CalendarDays,
+  package: Package,
   filter: Filter,
   'list-checks': ListChecks,
   shield: Shield,

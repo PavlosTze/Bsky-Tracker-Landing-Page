@@ -7,7 +7,9 @@ import {getMessages} from '../../../../../src/i18n/messages';
 const siteUrl = 'https://blueskytracker.app';
 
 export function generateStaticParams() {
-  return locales.flatMap((locale) => guideSlugs.map((slug) => ({locale, slug})));
+  return locales.flatMap((locale) => guideSlugs
+    .filter((slug) => getGuideArticle(slug, locale))
+    .map((slug) => ({locale, slug})));
 }
 
 export async function generateMetadata({params}) {
@@ -63,8 +65,8 @@ export default async function Page({params}) {
     description: guide.description,
     url: pageUrl,
     inLanguage: locale,
-    datePublished: '2026-10-26',
-    dateModified: '2026-10-26',
+    datePublished: guide.datePublished ?? '2026-10-26',
+    dateModified: guide.datePublished ?? '2026-10-26',
     articleSection: guide.eyebrow,
     image: guide.steps.map((step) => `${siteUrl}${step.image}`),
     author: {

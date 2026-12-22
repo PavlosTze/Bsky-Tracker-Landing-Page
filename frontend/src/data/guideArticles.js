@@ -152,17 +152,141 @@ export const guideArticles = {
     },
     keywords: ['who blocked me on Bluesky', 'see Bluesky blocks', 'Bluesky blocked by list', 'Bluesky block tracker'],
   },
+  'starter-packs-youre-in-bluesky': {
+    slug: 'starter-packs-youre-in-bluesky',
+    title: 'How to See Which Starter Packs You’re In on Bluesky',
+    description: 'Find the Bluesky starter packs that feature your account and see who created each one.',
+    datePublished: '2026-12-22',
+    heroTitleStart: 'How to See Which',
+    heroTitleAccent: 'Starter Packs You’re In',
+    heroTitleEnd: 'on Bluesky',
+    eyebrow: 'Starter packs',
+    icon: 'package',
+    quickAnswer: 'In Bluesky Tracker, open Lists and tap “Starter Packs In” to see which packs feature your account.',
+    steps: [
+      {
+        title: 'Open the Lists tab',
+        description: 'Tap Lists at the bottom of the home screen. The number above “Starter Packs In” shows how many packs the app found.',
+        image: '/guides/lists-cards.webp',
+        imageAlt: 'Lists tab with Starter Packs In on the left and Lists Blocked By on the right',
+      },
+      {
+        title: 'See who created each pack',
+        description: 'Tap “Starter Packs In” and look for the creator under each pack. Tap a pack to open it in Bluesky, or tap the question mark for help.',
+        image: '/guides/starter-packs-in.webp',
+        imageAlt: 'Starter Packs In help panel explaining how starter packs feature your account',
+      },
+    ],
+    note: {
+      title: 'Did a starter pack bring you new followers?',
+      text: 'A pack can help people discover your profile. The list shows where you’re featured, but it can’t tell you which pack led to a particular follow.',
+    },
+    keywords: ['Bluesky starter packs I’m in', 'find my Bluesky starter packs', 'Bluesky starter pack membership'],
+  },
+  'moderation-lists-youre-on-bluesky': {
+    slug: 'moderation-lists-youre-on-bluesky',
+    title: 'How to See Which Bluesky Moderation Lists You’re On',
+    description: 'Check which Bluesky moderation lists include you and what that means for your account.',
+    datePublished: '2026-12-22',
+    heroTitleStart: 'How to See Which',
+    heroTitleAccent: 'Bluesky Moderation Lists',
+    heroTitleEnd: 'You’re On',
+    eyebrow: 'Moderation lists',
+    icon: 'shield',
+    quickAnswer: 'In Bluesky Tracker, open Lists and tap “Lists Blocked By” to see moderation lists that include your account.',
+    steps: [
+      {
+        title: 'Find “Lists Blocked By”',
+        description: 'Tap Lists at the bottom of the home screen. Choose the top-right card. “Lists You’re Blocking” shows the lists you use yourself.',
+        image: '/guides/lists-cards.webp',
+        imageAlt: 'Lists Blocked By card to the right of Starter Packs In on the Lists tab',
+      },
+      {
+        title: 'Review a list',
+        description: 'Check the list name, description and creator. Tap the list to open it in Bluesky, or tap the question mark to see how membership affects you.',
+        image: '/guides/lists-blocked-by.webp',
+        imageAlt: 'Lists Blocked By help panel explaining how subscribers can mute or block list members',
+      },
+    ],
+    note: {
+      title: 'Does being on a list mean you’re blocked?',
+      text: 'People who subscribe to a moderation list can use it to mute or block its members. Seeing your account on a list doesn’t tell you who has blocked you.',
+    },
+    keywords: ['Bluesky moderation lists', 'what Bluesky lists am I on', 'Bluesky block lists'],
+  },
+  'previous-usernames-bluesky': {
+    slug: 'previous-usernames-bluesky',
+    title: 'How to See Someone’s Previous Usernames on Bluesky',
+    description: 'Look up a Bluesky account’s previous handles and see when each one was used.',
+    datePublished: '2026-12-22',
+    heroTitleStart: 'How to See Someone’s',
+    heroTitleAccent: 'Previous Usernames',
+    heroTitleEnd: 'on Bluesky',
+    eyebrow: 'Handle history',
+    icon: 'at-sign',
+    quickAnswer: 'Open the person’s profile in Bluesky Tracker and tap the clock in the top toolbar to see their Handle History.',
+    steps: [
+      {
+        title: 'Find the profile',
+        description: 'Tap the search icon on the home screen, enter a name or current handle, then tap the matching account.',
+        image: '/guides/profile-toolbar.webp',
+        imageAlt: 'Bluesky Tracker profile with the handle history clock beside the external link in the top toolbar',
+      },
+      {
+        title: 'Read the handle history',
+        description: 'Tap the clock in the top toolbar. The current handle appears in bold at the top, followed by any previous handles and their dates.',
+        image: '/guides/handle-history-panel.webp',
+        imageAlt: 'Handle History showing blueskytracker.app above the earlier handle bluesky-tracker.bsky.social',
+      },
+    ],
+    note: {
+      title: 'Handles and display names are different',
+      text: 'The handle is the username after the @ symbol. Handle History doesn’t track changes to the display name. The toolbar clock only appears when history is available.',
+    },
+    keywords: ['Bluesky handle history', 'previous Bluesky usernames', 'Bluesky username changes'],
+  },
+  'when-someone-followed-you-bluesky': {
+    slug: 'when-someone-followed-you-bluesky',
+    title: 'How to See When Someone Followed You on Bluesky',
+    description: 'Find the date someone followed you and compare it with the date you followed them.',
+    datePublished: '2026-12-22',
+    heroTitleStart: 'How to See',
+    heroTitleAccent: 'When Someone Followed You',
+    heroTitleEnd: 'on Bluesky',
+    eyebrow: 'Relationship history',
+    icon: 'calendar',
+    quickAnswer: 'Open a follower’s profile in Bluesky Tracker. Tap the clock beside the relationship badge and look for “They followed you on”.',
+    steps: [
+      {
+        title: 'Find the clock beside the badge',
+        description: 'From Network, tap Followers and open the person’s profile. Tap the clock beside the badge below their handle. The toolbar clock opens Handle History.',
+        image: '/guides/relationship-button.webp',
+        imageAlt: 'Relationship history clock next to the blue Follow each other badge',
+      },
+      {
+        title: 'Read the follow date',
+        description: 'In Relationship History, “They followed you on” gives their follow date. If you also follow them, compare it with “You followed on” to see who followed first.',
+        image: '/guides/relationship-history.webp',
+        imageAlt: 'Relationship History showing separate dates for You followed on and They followed you on',
+      },
+    ],
+    note: {
+      title: 'What if a date is missing?',
+      text: 'Each date appears only when the app has that follow record. If neither date is available, the clock beside the badge won’t appear.',
+    },
+    keywords: ['when someone followed me on Bluesky', 'Bluesky follow date', 'Bluesky relationship history'],
+  },
 };
 
 export const guideSlugs = Object.keys(guideArticles);
 
 export function getGuideArticle(slug, locale = 'en') {
+  if (!Object.hasOwn(guideArticles, slug)) return undefined;
   const guide = guideArticles[slug];
+  if (locale === 'en') return guide;
   const translation = guideArticleTranslations[locale]?.[slug];
 
-  if (!guide || !translation) {
-    return guide;
-  }
+  if (!translation) return undefined;
 
   return {
     ...guide,

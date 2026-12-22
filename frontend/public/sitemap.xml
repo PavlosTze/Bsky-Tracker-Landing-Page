@@ -20,7 +20,7 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/en/guides</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -61,8 +61,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://blueskytracker.app/en/guides/starter-packs-youre-in-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/en/guides/moderation-lists-youre-on-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/en/guides/previous-usernames-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/en/guides/when-someone-followed-you-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://blueskytracker.app/tr/guides</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -103,8 +127,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://blueskytracker.app/tr/guides/starter-packs-youre-in-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/tr/guides/moderation-lists-youre-on-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/tr/guides/previous-usernames-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/tr/guides/when-someone-followed-you-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://blueskytracker.app/pt-BR/guides</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -145,8 +193,32 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://blueskytracker.app/pt-BR/guides/starter-packs-youre-in-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/pt-BR/guides/moderation-lists-youre-on-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/pt-BR/guides/previous-usernames-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/pt-BR/guides/when-someone-followed-you-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://blueskytracker.app/ja/guides</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -183,6 +255,30 @@
   <url>
     <loc>https://blueskytracker.app/ja/guides/see-who-blocked-you-bluesky</loc>
     <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/ja/guides/starter-packs-youre-in-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/ja/guides/moderation-lists-youre-on-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/ja/guides/previous-usernames-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/ja/guides/when-someone-followed-you-bluesky</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
