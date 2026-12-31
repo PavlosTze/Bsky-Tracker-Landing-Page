@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export default function Engagement() {
   return (
     <>
@@ -25,6 +27,7 @@ export default function Engagement() {
       <p>You can’t tell. One person can like the photo, repost it and reply, giving you three interactions. Someone who doesn’t follow you can see a friend’s repost and join in too. And plenty of your followers might never have seen the shelf.</p>
       <p>That’s why you can get a figure over 100% on a small account. If you have ten followers and get twelve interactions, the result is 120%. With zero followers the calculation is undefined. Stick with the counts until you have a denominator.</p>
       <p>Some dashboards divide by impressions instead. That answers a different question about activity per display. Check which numbers go into a rate before comparing yours with somebody else’s.</p>
+      <p>Curious whether the same people keep joining the conversation? See how to <Link href="/en/guides/who-engages-with-you-bluesky">find who engages with you most on Bluesky</Link> and sort by replies.</p>
       <h2>What counts as a good rate?</h2>
       <p>Start with your own last ten comparable posts. Pick a consistent age for each one, say 24 hours. If you didn’t record those figures at the time, start with the next ten. Comparing a month’s worth of replies with an hour’s worth gives the older post quite a head start.</p>
       <p>Put the rates in order from lowest to highest. With ten posts, take the average of the fifth and sixth numbers. That’s your median. One unusually popular photo won’t pull it up the way it could pull up an average.</p>

@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export default function Engagement() {
   return (
     <>
@@ -25,6 +27,7 @@ export default function Engagement() {
       <p>Bunu bilemezsiniz. Aynı kişi fotoğrafı beğenip yeniden paylaşabilir ve yanıt yazabilir. Tek kişiden üç etkileşim gelir. Sizi takip etmeyen biri de bir arkadaşının yeniden paylaşımını görüp sohbete katılabilir. Takipçilerinizin birçoğu kitaplığı hiç görmemiş olabilir.</p>
       <p>Küçük bir hesapta oranın %100’ü aşabilmesinin nedeni bu. On takipçiniz ve on iki etkileşiminiz varsa oran %120 olur. Hiç takipçiniz yoksa sıfıra bölme yapamazsınız. İlk takipçiniz gelene kadar doğrudan sayılara bakın.</p>
       <p>Bazı analiz araçları toplamı gösterim sayısına böler. O zaman her gösterim başına ne kadar etkileşim aldığınızı ölçersiniz. Başkalarının sonuçlarıyla karşılaştırmadan önce oranların nasıl hesaplandığını kontrol edin.</p>
+      <p>Sohbete hep aynı kişiler mi katılıyor? <Link href="/tr/guides/who-engages-with-you-bluesky">Bluesky’de sizinle en çok kimlerin etkileşim kurduğunu</Link> ve listeyi yanıt sayısına göre nasıl sıralayacağınızı öğrenin.</p>
       <h2>İyi bir oran ne kadar?</h2>
       <p>Benzer son on gönderinizle başlayın. Her birinin aynı süre sonunda, örneğin 24 saat sonra aldığı etkileşimleri kullanın. O sırada kaydetmediyseniz sonraki on gönderiyle başlayın. Bir aylık yanıtları bir saatte gelenlerle karşılaştırırsanız eski gönderi epey avantajlı olur.</p>
       <p>Oranları küçükten büyüğe sıralayın. On gönderi için beşinci ve altıncı değerin ortalamasını alın. Bu sizin medyanınız. Beklenmedik ölçüde ilgi gören tek bir fotoğraf medyanı aritmetik ortalama kadar yukarı çekmez.</p>

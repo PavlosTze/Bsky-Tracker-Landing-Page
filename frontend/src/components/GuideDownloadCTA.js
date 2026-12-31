@@ -4,7 +4,7 @@ import appStoreButton from '../assets/app_store.webp';
 import playStoreButton from '../assets/play_store.webp';
 import {getImageSrc} from '../lib/images';
 
-const GuideDownloadCTA = ({messages}) => {
+const GuideDownloadCTA = ({messages, showFreeBadge = true}) => {
   const common = messages.common;
   const landing = messages.landing;
 
@@ -45,9 +45,11 @@ const GuideDownloadCTA = ({messages}) => {
         </a>
       </div>
 
-      <div className="mt-7 inline-flex rounded-lg border border-green-400/50 bg-green-500/15 px-4 py-2 text-sm font-medium text-green-300">
-        {common.freeBadge}
-      </div>
+      {showFreeBadge && (
+        <div className="mt-7 inline-flex rounded-lg border border-green-400/50 bg-green-500/15 px-4 py-2 text-sm font-medium text-green-300">
+          {common.freeBadge}
+        </div>
+      )}
 
       <div className="mt-7 flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-white/70">
         {landing.ctaBenefits.map((benefit) => (

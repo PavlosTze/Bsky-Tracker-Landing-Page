@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import Link from 'next/link';
 import { Card, CardContent } from './ui/card';
-import { BookOpen, ArrowRight, Wrench } from 'lucide-react';
+import { BookOpen, ArrowRight, MessageCircleHeart, Wrench } from 'lucide-react';
 import Header from './Header';
 import Footer from './Footer';
 import DownloadDialog from './DownloadDialog';
@@ -13,10 +13,10 @@ const Guides = ({locale = 'en', messages = getMessages('en')}) => {
   const [downloadDialogOpen, setDownloadDialogOpen] = useState(false);
   const guidesContent = messages.guides;
 
-  const guides = guidesContent.items.map((guide) => ({
-    ...guide,
-    icon: <Wrench className="w-6 h-6" />,
-  }));
+  const guides = guidesContent.items.map((guide) => {
+    const Icon = guide.id === 'who-engages-with-you-bluesky' ? MessageCircleHeart : Wrench;
+    return {...guide, icon: <Icon className="w-6 h-6" />};
+  });
 
   const handleDownloadClick = () => {
     setDownloadDialogOpen(true);

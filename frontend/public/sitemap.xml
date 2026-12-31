@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://blueskytracker.app/</loc>
-    <lastmod>2025-01-08</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/en/articles/bluesky-engagement-rate</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/tr/articles/bluesky-engagement-rate</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/pt-BR/articles/bluesky-engagement-rate</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -134,14 +134,20 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/ja/articles/bluesky-engagement-rate</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://blueskytracker.app/en/guides</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/en/guides/who-engages-with-you-bluesky</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -206,8 +212,14 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/tr/guides</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/tr/guides/who-engages-with-you-bluesky</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -272,8 +284,14 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/pt-BR/guides</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/pt-BR/guides/who-engages-with-you-bluesky</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -338,8 +356,14 @@
   </url>
   <url>
     <loc>https://blueskytracker.app/ja/guides</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://blueskytracker.app/ja/guides/who-engages-with-you-bluesky</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>

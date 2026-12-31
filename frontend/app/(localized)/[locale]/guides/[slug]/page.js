@@ -68,7 +68,7 @@ export default async function Page({params}) {
     datePublished: guide.datePublished ?? '2026-10-26',
     dateModified: guide.datePublished ?? '2026-10-26',
     articleSection: guide.eyebrow,
-    image: guide.steps.map((step) => `${siteUrl}${step.image}`),
+    image: guide.steps.filter((step) => step.image).map((step) => `${siteUrl}${step.image}`),
     author: {
       '@type': 'Organization',
       name: 'Bsky Tracker',

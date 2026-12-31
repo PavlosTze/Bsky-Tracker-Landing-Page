@@ -1,3 +1,5 @@
+import Link from 'next/link';
+
 export default function Engagement() {
   return (
     <>
@@ -25,6 +27,7 @@ export default function Engagement() {
       <p>Não dá para saber. A mesma pessoa pode curtir a foto, repostar e responder. São três interações. Alguém que não segue você pode ver uma repostagem de um amigo e entrar na conversa. E muitos seguidores talvez nem tenham visto a estante.</p>
       <p>É por isso que uma conta pequena pode passar de 100%. Com dez seguidores e doze interações, a taxa chega a 120%. Com zero seguidores, não dá para fazer a divisão. Por enquanto, acompanhe as contagens.</p>
       <p>Alguns painéis usam as impressões como divisor. Nesse caso, a medida indica a atividade por exibição. Antes de comparar seu resultado com o de outra pessoa, confira o que entrou em cada cálculo.</p>
+      <p>Será que são sempre as mesmas pessoas que entram na conversa? Veja <Link href="/pt-BR/guides/who-engages-with-you-bluesky">quem mais interage com você no Bluesky</Link> e ordene a lista pelo número de respostas.</p>
       <h2>O que é uma boa taxa?</h2>
       <p>Comece pelos seus dez últimos posts parecidos. Escolha um intervalo fixo, como as primeiras 24 horas de cada post. Se você não anotou os números na época, comece pelos próximos dez. Comparar um mês de respostas com uma hora dá uma bela vantagem ao post mais antigo.</p>
       <p>Coloque as taxas em ordem crescente. Com dez publicações, tire a média entre o quinto e o sexto valores. Essa é a mediana. Uma única foto muito popular não vai puxar o resultado para cima tanto quanto puxaria a média.</p>

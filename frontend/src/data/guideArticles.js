@@ -1,6 +1,52 @@
+import network from '../assets/en/1.webp';
+import {getImageSrc} from '../lib/images';
 import {guideArticleTranslations} from './guideArticleTranslations';
 
 export const guideArticles = {
+  'who-engages-with-you-bluesky': {
+    slug: 'who-engages-with-you-bluesky',
+    datePublished: '2026-12-31',
+    title: 'How to See Who Engages With You the Most on Bluesky',
+    heroTitleStart: 'How to See',
+    heroTitleAccent: 'Who Engages With You the Most',
+    heroTitleEnd: 'on Bluesky',
+    description: 'See who likes, replies to, reposts and quotes your Bluesky posts most often. Find regulars you haven’t followed yet and protect connections from bulk unfollows.',
+    eyebrow: 'Bluesky engagement',
+    icon: 'message-circle-heart',
+    showFreeBadge: false,
+    quickAnswer: 'In Bluesky Tracker, open Network and tap “Who engages with you”. Choose 7, 30 or 90 days and leave “Sort By” on “Most interactions” to see who appears at the top.',
+    steps: [
+      {
+        title: 'See who keeps coming back',
+        description: 'On the Network tab, look for “Who engages with you” beside “Follow each other”. The list opens with the last 7 days. Each person’s row shows their likes, replies, reposts and quotes, plus the date of their last interaction.',
+        image: getImageSrc(network),
+        imageAlt: 'Bluesky Tracker’s Network tab with Who engages with you to the right of Follow each other',
+        caption: 'Try 30 or 90 days and compare the names at the top. The longer periods include this week, so look for familiar names rather than comparing raw totals.',
+      },
+      {
+        title: 'Find the people who reply most often',
+        description: 'The screenshot shows 30 days sorted by likes. The first two people each gave two likes, but only the second replied. To see just the people who replied, choose “Replies” under “Interaction”. Then set “Sort By” to “Replies” to put the most frequent responders first.',
+        image: '/guides/who-engages-you.webp',
+        imageAlt: 'Bluesky Tracker showing 30 days of activity from 79 people, with the Interaction filter beside Sort By · Likes',
+        caption: 'You can do the same for likes, reposts or quotes. Choose “Most recent” to see who interacted last.',
+      },
+      {
+        title: 'Find people you don’t follow yet',
+        description: 'Keep the replies filter on and choose “People you don’t follow” under “Relationship”. Tap a name to open their profile. If you’d like to see their posts in your feed, follow them from the list.',
+      },
+      {
+        title: 'Keep people you follow out of bulk unfollows',
+        description: 'Set “Interaction” back to “All” and choose “Following without unfollow protection” under “Relationship”. Long-press a name, select the accounts you want to keep and open the menu. Choose the whitelist option that skips “Unfollow All”, review your selection and confirm.',
+      },
+    ],
+    note: {
+      title: 'Why are there more interactions than people?',
+      text: 'If one person likes and replies to the same post, that’s two interactions from one person. Counts reflect the activity available to the app, so older interactions may be missing.',
+      article: 'bluesky-engagement-rate',
+      linkText: 'How to calculate your Bluesky engagement rate',
+    },
+    keywords: ['who engages with me on Bluesky', 'who likes my Bluesky posts the most', 'Bluesky engagement tracker', 'most active Bluesky followers'],
+  },
   'see-who-unfollowed-you-bluesky': {
     slug: 'see-who-unfollowed-you-bluesky',
     title: 'How to See Who Unfollowed You on Bluesky',

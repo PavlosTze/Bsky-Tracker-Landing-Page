@@ -18,7 +18,7 @@ import {
     Heart,
     History,
     List,
-    Package,
+    MessageCircleHeart,
     Shield,
     Star,
     Target,
@@ -66,7 +66,7 @@ import {getMessages} from '../i18n/messages';
 const featuredGuides = new Map([
     ['clean-follows-bluesky', Wrench],
     ['see-who-unfollowed-you-bluesky', UserMinus],
-    ['starter-packs-youre-in-bluesky', Package],
+    ['who-engages-with-you-bluesky', MessageCircleHeart],
 ]);
 
 const screenshotSources = {
@@ -106,7 +106,7 @@ const LandingPage = ({locale = 'en', messages = getMessages('en')}) => {
     const common = messages.common;
     const landing = messages.landing;
 
-    const featureIcons = [Users, Wrench, Shield, CalendarDays, BarChart3, Filter, List, Target, Bookmark, BarChart3, History, Heart];
+    const featureIcons = [Users, MessageCircleHeart, Wrench, Shield, CalendarDays, BarChart3, Filter, List, Target, Bookmark, History, Heart];
     const features = landing.features.map((feature, index) => {
         const Icon = featureIcons[index];
         return {...feature, icon: <Icon className="w-6 h-6"/>};

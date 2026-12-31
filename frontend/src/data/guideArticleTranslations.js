@@ -1,5 +1,48 @@
+import networkTR from '../assets/tr/1.webp';
+import networkPT from '../assets/pt-BR/1.webp';
+import networkJA from '../assets/ja/1.webp';
+import {getImageSrc} from '../lib/images';
+
 export const guideArticleTranslations = {
   tr: {
+    'who-engages-with-you-bluesky': {
+      title: 'Bluesky’de sizinle en çok kimlerin etkileşim kurduğunu nasıl görürsünüz?',
+      heroTitleStart: 'Bluesky’de',
+      heroTitleAccent: 'sizinle en çok kimlerin etkileşim kurduğunu',
+      heroTitleEnd: 'nasıl görürsünüz?',
+      description: 'Bluesky gönderilerinizi en çok kimlerin beğendiğini, yanıtladığını, yeniden paylaştığını ve alıntıladığını görün. Henüz takip etmediğiniz kişileri keşfedin ve takipte kalmak istediklerinizi toplu işlemlerden koruyun.',
+      eyebrow: 'Bluesky etkileşimleri',
+      quickAnswer: 'Bluesky Tracker’da “Ağ” sekmesini açıp “Sizinle etkileşim kuranlar” kartına dokunun. 7, 30 veya 90 günü seçin. En çok etkileşim kuranları listenin başında görmek için “Sırala” menüsünde “En çok etkileşim” seçeneğini kullanın.',
+      steps: [
+        {
+          title: 'Gönderilerinize düzenli olarak kimler tepki veriyor?',
+          description: '“Ağ” sekmesinde “Karşılıklı Takipleştikleriniz” kartının yanında “Sizinle etkileşim kuranlar” kartını bulabilirsiniz. Liste ilk açıldığında son 7 günü gösterir. Her kişinin beğeni, yanıt, yeniden paylaşım ve alıntı sayılarını ve son etkileşim tarihini görebilirsiniz.',
+          image: getImageSrc(networkTR),
+          imageAlt: 'Bluesky Tracker’da Ağ sekmesinde Karşılıklı Takipleştikleriniz kartının sağındaki Sizinle etkileşim kuranlar kartı',
+          caption: '30 veya 90 günü seçip üst sıralardaki isimlere tekrar bakın. Bu dönemler son 7 günü de içerdiğinden toplam sayılardan çok hangi isimlerin tekrar karşınıza çıktığına dikkat edin.',
+        },
+        {
+          title: 'En sık yanıt verenleri bulun',
+          description: 'Ekran görüntüsünde son 30 günün listesi beğeni sayısına göre sıralanmış. İlk iki kişi de ikişer beğeni bırakmış ama yalnızca ikinci kişi yanıt vermiş. Sadece yanıt verenleri görmek için “Etkileşim” menüsünden “Yanıtlar”ı seçin. En sık yanıt verenleri başa almak için “Sırala” menüsünden de “Yanıtlar”ı seçin.',
+          imageAlt: 'Bluesky Tracker’da son 30 günde etkileşim kuran 79 kişi ve beğeniye göre sıralama seçeneğinin yanındaki etkileşim filtresi',
+          caption: 'Aynı işlemi beğeniler, yeniden paylaşımlar veya alıntılar için de yapabilirsiniz. En son kimin etkileşim kurduğunu görmek için “En yeni”yi seçin.',
+        },
+        {
+          title: 'Henüz takip etmediğiniz kişileri keşfedin',
+          description: 'Yanıt filtresi açıkken “Takip durumu” menüsünden “Takip etmedikleriniz”i seçin. Profilini incelemek istediğiniz kişinin adına dokunun. Gönderilerini akışınızda görmek isterseniz listeden takip edebilirsiniz.',
+        },
+        {
+          title: 'Takipte kalmak istediğiniz kişileri koruyun',
+          description: '“Etkileşim” menüsünden “Tümü”nü, “Takip durumu” menüsünden “Takipten çıkarma koruması olmayan takip ettikleriniz”i seçin. Bir isme uzun basın, korumak istediğiniz hesapları seçin ve menüyü açın. “Herkesin Takibini Bırak” işleminden hariç tutan beyaz liste seçeneğine dokunun. Seçiminizi kontrol edip onaylayın.',
+        },
+      ],
+      note: {
+        title: 'Etkileşim sayısı neden kişi sayısından fazla?',
+        text: 'Bir kişi aynı gönderiyi hem beğenir hem de yanıtlarsa iki etkileşim sayılır. Sayılar uygulamanın erişebildiği verilere dayanır. Bazı eski etkileşimler eksik olabilir.',
+        linkText: 'Bluesky’de etkileşim oranı nasıl hesaplanır?',
+      },
+      keywords: ['Bluesky’de benimle en çok kim etkileşim kuruyor', 'Bluesky gönderilerimi kim beğeniyor', 'Bluesky etkileşim takibi'],
+    },
     'starter-packs-youre-in-bluesky': {
       title: 'Bluesky’de yer aldığınız başlangıç paketlerini nasıl görürsünüz?',
       heroTitleStart: 'Bluesky’de',
@@ -193,6 +236,44 @@ export const guideArticleTranslations = {
     },
   },
   'pt-BR': {
+    'who-engages-with-you-bluesky': {
+      title: 'Como ver quem mais interage com você no Bluesky',
+      heroTitleStart: 'Como ver',
+      heroTitleAccent: 'quem mais interage com você',
+      heroTitleEnd: 'no Bluesky',
+      description: 'Veja quem mais curte, responde, reposta e cita seus posts no Bluesky. Descubra pessoas que você ainda não segue e proteja quem você quer continuar seguindo.',
+      eyebrow: 'Engajamento no Bluesky',
+      quickAnswer: 'No Bluesky Tracker, abra a aba “Rede” e toque em “Quem interage com você”. Escolha 7, 30 ou 90 dias e mantenha “Mais interações” em “Ordenar por” para ver quem aparece no topo.',
+      steps: [
+        {
+          title: 'Veja quem interage com frequência',
+          description: 'Na aba “Rede”, procure “Quem interage com você” ao lado de “Se seguem mutuamente”. A lista abre com os últimos 7 dias. Para cada pessoa, você vê o número de curtidas, respostas, repostagens e citações, além da data da última interação.',
+          image: getImageSrc(networkPT),
+          imageAlt: 'Aba Rede do Bluesky Tracker com Quem interage com você à direita de Se seguem mutuamente',
+          caption: 'Mude para 30 ou 90 dias e compare os nomes no topo. Como esses períodos também incluem os últimos 7 dias, vale mais observar quais nomes se repetem do que comparar os totais.',
+        },
+        {
+          title: 'Descubra quem mais responde aos seus posts',
+          description: 'A imagem mostra os últimos 30 dias em ordem de curtidas. As duas primeiras pessoas deram duas curtidas cada, mas só a segunda respondeu. Em “Interação”, escolha “Respostas” para ver apenas quem respondeu. Depois, em “Ordenar por”, escolha “Respostas” para ver no topo quem mais respondeu.',
+          imageAlt: 'Bluesky Tracker com 79 pessoas que interagiram nos últimos 30 dias e o filtro de interação ao lado da ordenação por curtidas',
+          caption: 'Faça o mesmo com curtidas, repostagens ou citações. Escolha “Mais recentes” para ver quem interagiu por último.',
+        },
+        {
+          title: 'Encontre pessoas que você ainda não segue',
+          description: 'Mantenha o filtro de respostas e escolha “Pessoas que você não segue” em “Relação”. Toque em um nome para abrir o perfil. Se quiser ver os posts dessa pessoa no seu feed, você pode segui-la pela própria lista.',
+        },
+        {
+          title: 'Proteja quem você quer continuar seguindo',
+          description: 'Em “Interação”, volte para “Todos”. Em “Relação”, escolha “Seguindo sem proteção contra remoção”. Pressione e segure um nome, selecione as contas que quer manter e abra o menu. Escolha a opção de lista branca que ignora essas contas ao usar “Deixar de Seguir Todos”. Confira a seleção e confirme.',
+        },
+      ],
+      note: {
+        title: 'Por que há mais interações do que pessoas?',
+        text: 'Se uma pessoa curte e responde ao mesmo post, são duas interações de uma só pessoa. A contagem depende do histórico disponível no app, então algumas interações antigas podem ficar de fora.',
+        linkText: 'Como calcular sua taxa de engajamento no Bluesky',
+      },
+      keywords: ['quem mais interage comigo no Bluesky', 'quem mais curte meus posts no Bluesky', 'engajamento no Bluesky'],
+    },
     'starter-packs-youre-in-bluesky': {
       title: 'Como ver em quais pacotes iniciais do Bluesky você está',
       heroTitleStart: 'Como ver',
@@ -330,6 +411,44 @@ export const guideArticleTranslations = {
     },
   },
   ja: {
+    'who-engages-with-you-bluesky': {
+      title: 'Blueskyで自分の投稿によく反応する人を調べる方法',
+      heroTitleStart: 'Blueskyで',
+      heroTitleAccent: '自分の投稿によく反応する人',
+      heroTitleEnd: 'を調べる方法',
+      description: 'Blueskyでいいね、返信、リポスト、引用をよくしてくれる人を確認しましょう。まだフォローしていない人を見つけたり、今後もフォローしたい人を一括フォロー解除の対象から外したりできます。',
+      eyebrow: 'Blueskyのエンゲージメント',
+      quickAnswer: 'Bluesky Trackerの「ネットワーク」タブで「あなたに反応した人」をタップします。7日間、30日間、90日間から期間を選び、「並べ替え」を「反応が多い順」にすると、よく反応してくれる人が上位に表示されます。',
+      steps: [
+        {
+          title: 'よく見かける名前を探す',
+          description: '「ネットワーク」タブの「相互フォロー」の右に「あなたに反応した人」があります。最初は過去7日間の一覧が表示されます。各アカウントのいいね、返信、リポスト、引用の件数と、最後に反応した日付を確認できます。',
+          image: getImageSrc(networkJA),
+          imageAlt: 'Bluesky Trackerの「ネットワーク」タブで「相互フォロー」の右にある「あなたに反応した人」',
+          caption: '30日間や90日間に切り替えて、上位の顔ぶれを比べてみましょう。どちらの期間にも直近の7日間が含まれるので、合計件数よりも、繰り返し登場する名前に注目してみてください。',
+        },
+        {
+          title: '返信をよくくれる人を見つける',
+          description: '画像では、過去30日間に反応した人をいいねの多い順に並べています。上から2人ともいいねは2件ですが、返信したのは2人目だけです。「反応の種類」で「返信」を選ぶと、返信をくれた人だけが表示されます。さらに「並べ替え」でも「返信」を選ぶと、返信が多い人から順に表示されます。',
+          imageAlt: 'Bluesky Trackerで過去30日間に反応した79人をいいね順に表示した画面。並べ替えの左に「反応の種類」フィルターがある。',
+          caption: 'いいね、リポスト、引用も同じように確認できます。最後に反応した人を知りたいときは「最近の反応順」を選びます。',
+        },
+        {
+          title: 'まだフォローしていない人を探す',
+          description: '返信で絞り込んだまま、「フォロー関係」で「フォローしていない人」を選びます。名前をタップしてプロフィールを開き、その人の投稿をフィードで読みたいと思ったら、一覧からフォローできます。',
+        },
+        {
+          title: 'フォローを続けたい人を一括解除の対象から外す',
+          description: '「反応の種類」を「すべて」に戻し、「フォロー関係」で「一括解除の対象になっているフォロー中の人」を選びます。名前を長押しして、フォローを続けたい人を選択します。メニューから「選択項目をホワイトリストに追加（「すべてフォロー解除」でスキップ）」を選び、対象を確認して確定します。',
+        },
+      ],
+      note: {
+        title: '反応の件数が人数より多いのはなぜ？',
+        text: '同じ人が1件の投稿にいいねと返信をすると、1人で2件の反応になります。アプリで取得できる履歴をもとに集計するため、古い反応が一部含まれない場合があります。',
+        linkText: 'Blueskyのエンゲージメント率を計算する方法',
+      },
+      keywords: ['Blueskyでよく反応してくれる人', 'Blueskyでいいねが多い人', 'Blueskyのエンゲージメント分析'],
+    },
     'starter-packs-youre-in-bluesky': {
       title: 'Blueskyで自分が含まれるスターターパックを確認する方法',
       heroTitleStart: 'Blueskyで自分が含まれる',

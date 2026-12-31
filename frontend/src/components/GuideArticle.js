@@ -8,6 +8,7 @@ import {
   Filter,
   Info,
   ListChecks,
+  MessageCircleHeart,
   Package,
   Shield,
   UserMinus,
@@ -26,6 +27,7 @@ const guideIcons = {
   package: Package,
   filter: Filter,
   'list-checks': ListChecks,
+  'message-circle-heart': MessageCircleHeart,
   shield: Shield,
   'user-minus': UserMinus,
   users: Users,
@@ -84,7 +86,7 @@ const GuideArticle = ({guide, locale = 'en', messages = getMessages('en')}) => {
                 <div className="space-y-6">
                   {guide.steps.map((step, index) => (
                     <Card key={step.title} className="overflow-hidden border-white/15 bg-white/10 backdrop-blur-md">
-                      <CardContent className="grid gap-6 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_280px] md:items-center">
+                      <CardContent className={`grid gap-6 p-5 sm:p-7 ${step.image ? 'md:grid-cols-[minmax(0,1fr)_280px] md:items-center' : ''}`}>
                         <div>
                           <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-blue-500 font-bold text-white">
                             {index + 1}
@@ -93,15 +95,17 @@ const GuideArticle = ({guide, locale = 'en', messages = getMessages('en')}) => {
                           <p className="mt-3 leading-relaxed text-white/90">{step.description}</p>
                           {step.caption && <p className="mt-4 text-sm leading-relaxed text-blue-200">{step.caption}</p>}
                         </div>
-                        <div className="flex justify-center rounded-2xl border border-white/10 bg-black/20 p-3">
-                          <img
-                            src={step.image}
-                            alt={step.imageAlt}
-                            className="max-h-[540px] w-auto max-w-full rounded-xl object-contain"
-                            loading={index === 0 ? 'eager' : 'lazy'}
-                            decoding="async"
-                          />
-                        </div>
+                        {step.image && (
+                          <div className="flex justify-center rounded-2xl border border-white/10 bg-black/20 p-3">
+                            <img
+                              src={step.image}
+                              alt={step.imageAlt}
+                              className="max-h-[540px] w-auto max-w-full rounded-xl object-contain"
+                              loading={index === 0 ? 'eager' : 'lazy'}
+                              decoding="async"
+                            />
+                          </div>
+                        )}
                       </CardContent>
                     </Card>
                   ))}
@@ -114,11 +118,16 @@ const GuideArticle = ({guide, locale = 'en', messages = getMessages('en')}) => {
                   <div>
                     <h2 className="text-lg font-semibold text-white">{guide.note.title}</h2>
                     <p className="mt-2 leading-relaxed text-white/90">{guide.note.text}</p>
+                    {guide.note.article && (
+                      <Link href={`/${locale}/articles/${guide.note.article}`} className="mt-3 inline-block text-blue-200 underline underline-offset-4 hover:text-white">
+                        {guide.note.linkText}
+                      </Link>
+                    )}
                   </div>
                 </CardContent>
               </Card>
 
-              <GuideDownloadCTA messages={messages} />
+              <GuideDownloadCTA messages={messages} showFreeBadge={guide.showFreeBadge} />
 
               <div className="flex justify-center">
                 <Button asChild variant="outline" className="border-white/30 text-white hover:bg-white/10">
