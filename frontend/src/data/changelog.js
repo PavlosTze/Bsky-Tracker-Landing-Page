@@ -1,8 +1,17 @@
 export const changelogData = [
     {
+        version: "4.2.0",
+        date: "December 31, 2026",
+        isLatest: true,
+        changes: [
+            "Discover who engages with your posts over the last 7, 30 or 90 days.",
+            "Filter interactions, follow users and protect connections from bulk unfollows."
+        ]
+    },
+    {
         version: "4.1.0",
         date: "December 20, 2026",
-        isLatest: true,
+        isLatest: false,
         changes: [
             "Open any user's profile to see which users it blocks and which users block it.",
             "Also explore the moderation lists and starter packs that include that profile."
